@@ -12,3 +12,4 @@ states.
 
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
+![make.fun](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg) ![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/eager-otter-56/exact-set-cover/rank.svg) ![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/eager-otter-56/exact-set-cover/reward.svg)
